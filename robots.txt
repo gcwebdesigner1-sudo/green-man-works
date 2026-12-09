@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gcwebdesigner1-sudo.github.io/green-man-works/sitemap.xml
+Sitemap: https://www.thegreenmanworks.com/sitemap.xml

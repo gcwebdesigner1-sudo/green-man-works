@@ -333,3 +333,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   .step { grid-area: auto; opacity: 1; transform: none; }
   .js .rise { opacity: 1; transform: none; }
 }
+
+/* linked city chips (home areas section) */
+.cities a { text-decoration: none; display: block; margin: -9px -12px; padding: 9px 12px; color: var(--tarp-lt); }
+.cities a:hover { color: #fff; }
