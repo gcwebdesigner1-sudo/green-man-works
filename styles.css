@@ -1,3 +1,5 @@
+@font-face { font-family: "Archivo"; font-style: normal; font-weight: 400 700; font-display: swap; src: url(assets/fonts/archivo-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Big Shoulders Display"; font-style: normal; font-weight: 700 900; font-display: swap; src: url(assets/fonts/big-shoulders-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 :root {
   --canvas: #ecebe5;
   --paper: #f6f5f1;
@@ -281,7 +283,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .quote h2 { font-size: clamp(56px, 8vw, 120px); margin-bottom: 22px; }
 .quote-copy p { font-size: 18px; max-width: 40ch; }
 .quote-phone { display: inline-block; margin: 18px 0 6px; font: 900 clamp(44px, 6vw, 80px)/1 var(--display); text-decoration: none; border-bottom: 4px solid var(--strap-ink); }
-.quote .small { color: rgba(26, 15, 5, .75); }
+.quote .small { color: var(--strap-ink); }
 .quote-form { background: var(--paper); color: var(--ink); padding: clamp(22px, 3vw, 40px); border-radius: 4px; box-shadow: 0 40px 80px -40px rgba(80, 30, 0, .6); }
 .field { margin-bottom: 18px; flex: 1; }
 .field label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 6px; }
@@ -337,3 +339,4 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 /* linked city chips (home areas section) */
 .cities a { text-decoration: none; display: block; margin: -9px -12px; padding: 9px 12px; color: var(--tarp-lt); }
 .cities a:hover { color: #fff; }
+.foot .checked { font-size: 13px; opacity: .75; }
