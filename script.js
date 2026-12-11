@@ -168,6 +168,7 @@
     err.textContent = '';
     const what = (f.get('what') || '').trim();
     const body = `Hi Braxton, I'd like a quote for a dumpster bag.\nName: ${nm}\nAddress: ${ad}\nBags: ${f.get('bags')}\nWhen: ${f.get('when')}` + (what ? `\nWhat's going in: ${what}` : '');
+    if (window.gtag) gtag('event', 'generate_lead', { method: via === 'email' ? 'quote_form_email' : 'quote_form_text', bags: String(f.get('bags')) });
     if (via === 'email') {
       location.href = `mailto:Thegreenmanworks@gmail.com?subject=${encodeURIComponent('Dumpster quote: ' + ad)}&body=${encodeURIComponent(body)}`;
     } else {
