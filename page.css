@@ -5,7 +5,7 @@
 .phero { background: var(--forest); color: #eef3ef; padding: calc(var(--nav-h) + clamp(28px, 5vw, 64px)) var(--gut) clamp(40px, 6vw, 80px); }
 .phero-in { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(28px, 5vw, 72px); align-items: center; }
 .crumbs { font-size: 14px; color: #a9bdb1; margin: 0 0 18px; }
-.crumbs a { color: #d7e4dc; text-decoration: none; }
+.crumbs a { color: #d7e4dc; text-decoration: underline; text-underline-offset: 3px; }
 .crumbs a:hover { text-decoration: underline; }
 .phero h1 { font-size: clamp(48px, 8.4vw, 112px); text-transform: uppercase; line-height: .9; }
 .phero h1 em { font-style: normal; color: var(--tarp-lt); display: block; }
